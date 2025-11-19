@@ -1,6 +1,6 @@
 {
-  "name": "@accord_33/react-dep-analyzer", 
-  "version": "1.0.0",
+  "name": "@accord_33/react-dep-analyzer",
+  "version": "1.0.1",
   "description": "Project local dependency analyzer using Mermaid",
   "type": "module",
   "main": "analyze.js",
