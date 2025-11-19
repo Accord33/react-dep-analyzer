@@ -1,0 +1,37 @@
+{
+  "name": "@accord_33/react-dep-analyzer", 
+  "version": "1.0.0",
+  "description": "Project local dependency analyzer using Mermaid",
+  "type": "module",
+  "main": "analyze.js",
+  "bin": {
+    "analyze": "./analyze.js"
+  },
+  "scripts": {
+    "postinstall": "node setup.js"
+  },
+  "files": [
+    "analyze.js",
+    "setup.js",
+    "analyzer.config.json"
+  ],
+  "keywords": [
+    "react",
+    "nextjs",
+    "dependency",
+    "graph",
+    "mermaid"
+  ],
+  "author": "Kazuto Sakabe",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Accord33/react-dep-analyzer.git"
+  },
+  "dependencies": {
+    "commander": "^11.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

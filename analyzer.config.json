@@ -1,0 +1,8 @@
+{
+    "extensions": [
+        ".tsx",
+        ".ts",
+        ".jsx",
+        ".js"
+    ]
+}
